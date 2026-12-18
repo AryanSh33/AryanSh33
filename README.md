@@ -12,7 +12,7 @@
 <img src="https://www.lambdatest.com/resources/images/news24.gif" height="140" alt="coding gif"/>
 
 ### 👋 Hey, I'm **Aryan Sharma**
-#### CS (AIML) @ RCOEM Nagpur · Building AI systems that actually work
+#### Bengaluru · Building AI systems that actually work
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5733?style=for-the-badge&logo=firefox&logoColor=white)](https://portfolio-gamma-murex-ng346je3tr.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/)
@@ -29,8 +29,8 @@
 ```python
 aryan = {
     "role"       : "Aspiring Software Developer & AI/ML Engineer",
-    "university" : "RCOEM Nagpur — B.Tech CSE (AIML)  |  CGPA: 8.15",
-    "focus"      : ["Deep Learning", "Computer Vision", "NLP", "Cybersecurity AI"],
+    "university" : "RCOEM Nagpur — B.Tech CSE (AIML)  |  CGPA: 8.28",
+    "focus"      : ["Deep Learning", "Computer Vision", "NLP", "RAG", "Cybersecurity AI"],
     "currently"  : "Building hybrid ViT-ResNet50 DeepFake Detection (99.33% acc)",
     "patent"     : "Registered Design Patent @ IPO 2025 🏅",
     
@@ -65,6 +65,24 @@ Engineered a **Quantized Graph Neural Network (QGNN)** for real-time threat anom
 A **FastAPI**-based system with **BERT-based semantic keyphrase extraction** and LLM summarization — turning dense research papers into concise, context-aware insights for researchers.
 
 `FastAPI` `BERT` `NLP` `Python`
+
+---
+
+### 🎙️ [Voice-based RAG – Speak to Your PDFs](https://github.com/AryanSh33/voice-based-rag)
+> *Voice question in, spoken answer out · 5 languages: English, Hindi, Marathi, Kannada, Telugu*
+
+Built a multilingual voice assistant that answers questions grounded in your own PDFs. **Groq Whisper** transcribes the question, **Gemini** translates it for retrieval and writes the answer, and **Chroma** fetches the top matching chunks. Replies are spoken back through a **Sarvam Bulbul → Gemini TTS → browser voice** fallback chain, so there is always an answer you can hear.
+
+`Python` `Streamlit` `Chroma` `Gemini` `Groq Whisper` `Sarvam TTS` `Render`
+
+---
+
+### 🧩 [RAG Projects – LangChain Collection](https://github.com/AryanSh33/RAG-projects)
+> *Retrieval-Augmented Generation apps, each self-contained*
+
+A growing set of RAG apps built with **LangChain**. **resume-chatbot** lets you upload a resume PDF and chat with it, handling follow-ups and showing which sections each answer came from. **guardrailTest** is a grounding checker: give it a reference document and an AI answer, and it reports which claims the document actually supports, using a Groq LLM judge with guardrails plus an offline lexical judge.
+
+`LangChain` `Gemini` `FAISS` `Chroma` `Groq` `Streamlit` `pytest`
 
 ---
 
@@ -126,8 +144,8 @@ Designed a **Swin-UNet** architecture for automated MRI brain tumor segmentation
 | 🏅 | Achievement |
 |---|---|
 | 📜 | **Registered Design Patent** — "A Cap for Stick Shaped Products Packaging" (IPO, 2025) |
-| 💻 | **2000+ coding problems** solved across platforms |
-| ⚡ | **1000+ LeetCode** problems solved |
+| 💻 | **2200+ coding problems** solved across platforms |
+| ⚡ | **1200+ LeetCode** problems solved |
 | 🏆 | Multiple **hackathon** participations with rapid prototyping |
 
 ---
